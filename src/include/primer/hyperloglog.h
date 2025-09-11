@@ -34,6 +34,9 @@ class HyperLogLog {
  public:
   /** @brief Disable default constructor. */
   HyperLogLog() = delete;
+// HyperLogLog() 是类HyperLogLog的默认构造函数（无参构造函数）
+// = delete 表示显式禁用这个构造函数
+// 作用是防止编译器自动生成默认构造函数，强制用户必须使用其他有参构造函数来创建对象 
 
   explicit HyperLogLog(int16_t n_bits);
 
